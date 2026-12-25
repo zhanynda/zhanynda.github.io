@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="kk"><head><meta charset="utf-8"><title>Жанында: көмек платформасы</title>
+<meta name="claude:search" content="«Жанында» — көмекке мұқтаж адамдар мен еріктілерді байланыстыратын платформаның прототипі, қазақ тілінде. Келуші өтінішін өз сөзімен жазады, браузердегі модель оның түрі мен жеделдігін анықтап, лайықты үш еріктіні ұсынады. Ерікті болып тіркелу, презентация, инфографика, бейнеролик, промпттар, QR-кодтар және ЖИ этикасы бар. Сары, жасыл және маржан түсті безендірілген сайт. Volunteer matching, волонтерлік.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@400..800&family=Golos+Text:wght@400..700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffdf8,#0a2a2b);--ink:light-dark(#0b3b3c,#f4efdf);--soft:light-dark(#41605f,#b7cdc8);--card:light-dark(#ffffff,#103a3b);--rule:light-dark(#d9e3dc,#2a5655);--sun:light-dark(#ffcf4d,#17405a);--onsun:light-dark(#0b3b3c,#fff6df);--deep:#0f5b5a;--coral:#f4603f;--btn:#c23d20;--tint:light-dark(#fff1c9,#17494a);--mark:light-dark(#b5371b,#ff9a7d);
+--sky:light-dark(#ffcf4d,#17405a);--far:light-dark(#8fc3b6,#3f7686);--near:light-dark(#4d9c92,#2b6275);--ground:light-dark(#f3b13c,#1d5a5a);--path:light-dark(#ffe6a3,#2f7a74);--b1:light-dark(#fff6df,#2f6c7c);--b1s:light-dark(#e9cf98,#235663);--b2:light-dark(#f58a63,#1f5262);--b2s:light-dark(#d8653f,#173f4d);--b3:light-dark(#cfe5da,#2a6170);--b3s:light-dark(#9cc8bb,#1f4b58);--snow:light-dark(#fffdf6,#d6e8ea);--sunc:#fff6df}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 'Golos Text',Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Geologica,Arial,sans-serif;line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.015em}
+h1{font-size:clamp(34px,4.7vw,58px);font-weight:800}h2{font-size:clamp(28px,3.6vw,44px);font-weight:750}h3{font-size:20px;font-weight:700;line-height:1.25;letter-spacing:0}
+p{margin:0;max-width:62ch}a{color:inherit}img,svg,video{display:block;max-width:100%}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+.lead{margin-top:14px;color:var(--soft);font-size:18px}
+header{position:sticky;top:0;z-index:9;background:var(--sun);color:var(--onsun)}
+header .in{display:flex;align-items:center;gap:20px;padding:8px max(5vw,16px);max-width:none}
+.brand{display:flex;align-items:center;gap:10px;font:800 21px Geologica,Arial;text-decoration:none;min-height:44px;flex:none}
+.brand svg{width:34px;height:34px}nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;padding:10px 11px;text-decoration:none;font-size:15px;font-weight:500;border-radius:8px}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.btn,button{font:600 16px 'Golos Text',Arial;min-height:46px;border-radius:12px;border:0;padding:11px 20px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.btn{background:var(--btn);color:#fff}.btn:hover{background:#a83219}.btn.alt{background:#0b3b3c;color:#fff6df}
+:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+.hero{background:var(--sun);color:var(--onsun);position:relative;overflow:hidden}
+.hero .txt{position:relative;z-index:2;padding:clamp(24px,4vw,54px) max(5vw,16px) 0;max-width:760px}.hero p{font-size:19px;margin:16px 0 22px;max-width:44ch}
+.row{display:flex;flex-wrap:wrap;gap:12px}.hero .art svg{width:100%;height:auto;overflow:visible}.hero .art{margin-top:-13vw}
+@media(max-width:820px){.hero .art{margin:12px 0 0;overflow:hidden}.hero .art svg{overflow:hidden;width:190%;max-width:none;margin-left:-88%}header .in{flex-wrap:wrap;gap:0 12px;padding-block:4px}nav{margin:0 -8px;width:calc(100% + 16px)}html{scroll-padding-top:110px}}
+.tool{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,3vw,44px);margin-top:32px;align-items:start}
+@media(max-width:820px){.tool{grid-template-columns:minmax(0,1fr)}}
+label,.lab{font-weight:600;font-size:15px;display:block;margin:0 0 6px}
+textarea,select,input[type=text]{width:100%;font:400 17px/1.45 'Golos Text',Arial;color:var(--ink);background:var(--card);border:2px solid var(--rule);border-radius:12px;padding:12px 14px;min-height:48px}
+textarea{min-height:128px;resize:vertical}.f{margin-bottom:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button,.chip{background:var(--tint);color:var(--ink);font-size:15px;font-weight:500;padding:9px 14px;min-height:44px;border-radius:22px;text-align:left}
+.chips button[aria-pressed=true]{background:var(--deep);color:#fff}
+.out{background:var(--tint);border-radius:20px;padding:clamp(18px,2.4vw,30px)}
+.got{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;margin-bottom:12px}.got b{font:750 24px/1.2 Geologica,Arial}
+.tag{background:var(--deep);color:#fff;border-radius:8px;padding:3px 10px;font-size:14px;font-weight:600}.tag.k3{background:var(--btn)}
+.small{font-size:15px;color:var(--soft)}
+.v{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:4px 14px;align-items:center;background:var(--card);border-radius:16px;padding:14px;margin-top:12px}
+.v .av{width:64px;height:64px;border-radius:50%;overflow:hidden;background:#ffcf4d}.v h3{font-size:18px}.v .pct{font:800 24px Geologica,Arial}
+.v ul{margin:2px 0 0;padding:0;list-style:none;font-size:15px;color:var(--soft)}.v button{grid-column:2/4;justify-self:start;background:var(--deep);color:#fff;margin-top:6px}.v button:hover{background:#0b3b3c}
+@media(max-width:480px){.v{grid-template-columns:52px minmax(0,1fr) auto}.v .av{width:52px;height:52px}.v button{grid-column:1/4;justify-self:stretch}}
+.alarm{background:var(--btn);color:#fff;border-radius:16px;padding:18px 20px}.alarm b{display:block;font:750 22px/1.25 Geologica,Arial;margin-bottom:4px}
+.deep{background:#0f5b5a;color:#fff6df}.deep .lead,.deep .small{color:#cfe5da}.deep label,.deep .lab{color:#fff6df}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:34px;padding:0;list-style:none}
+.steps svg{border-radius:16px;margin-bottom:14px;width:100%}.steps p{font-size:16px;color:var(--soft);margin-top:6px}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,60px)}@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.chart{margin:0}.chart .b{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;align-items:center;margin-top:12px}.chart .t{height:44px;display:flex;align-items:center;gap:12px}
+.chart i{display:block;height:44px;background:#c98a00;border-radius:0 4px 4px 0;flex:none}.chart .last i{background:var(--coral)}.chart b{font:750 20px Geologica,Arial;white-space:nowrap}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:44px;border-top:2px solid var(--rule);padding-top:28px}.figs b{display:block;font:800 clamp(30px,4.4vw,56px)/1.05 Geologica,Arial;color:var(--mark)}@media(max-width:700px){.figs{grid-template-columns:minmax(0,1fr)}}
+details{border-top:2px solid var(--rule);padding:6px 0}summary{cursor:pointer;font:700 18px/1.35 Geologica,Arial;padding:12px 0;min-height:44px}
+pre{white-space:pre-wrap;font:16px/1.55 'Golos Text',Arial;background:var(--tint);border-radius:12px;padding:16px;margin:4px 0 12px}
+.copy{background:var(--deep);color:#fff;margin-bottom:14px}
+.sun{background:var(--sun);color:var(--onsun)}.sun .small,.sun .lead{color:inherit}
+.eth{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px clamp(24px,4vw,60px);margin-top:32px}@media(max-width:700px){.eth{grid-template-columns:minmax(0,1fr)}}
+video{width:100%;border-radius:18px;background:#0b3b3c;aspect-ratio:16/9;margin-top:28px}
+footer{background:#0b3b3c;color:#fff6df;padding:36px max(5vw,16px)}footer .in{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}
+.src li{margin-bottom:8px}.src{padding-left:20px;font-size:15px;overflow-wrap:anywhere}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.goals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px clamp(24px,4vw,60px);margin-top:32px}@media(max-width:700px){.goals{grid-template-columns:minmax(0,1fr)}}.goals p,.brandrow p{color:var(--soft);margin-top:6px}
+.brandrow{display:grid;grid-template-columns:240px minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center;margin-top:52px}.brandrow .em{background:#ffcf4d;border-radius:24px;padding:36px}@media(max-width:600px){.brandrow{grid-template-columns:minmax(0,1fr)}.brandrow .em{max-width:220px}}
+.sw{display:flex;gap:12px;margin-top:18px}.sw span{flex:1;border-radius:14px;padding:14px;font-size:14px;font-weight:600;min-height:72px}
+.deck{margin-top:28px;background:#0b3b3c;border-radius:18px;overflow:hidden}.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.track>*{flex:0 0 100%;scroll-snap-align:center;aspect-ratio:16/9;width:100%;height:auto;object-fit:contain;margin:0;border-radius:0}
+.ctl{display:flex;align-items:center;gap:12px;margin-top:14px;flex-wrap:wrap}.ctl button{background:#ffcf4d;color:#0b3b3c}.ctl button:disabled{opacity:.4;cursor:default}.ctl span{font-weight:600;min-width:76px;text-align:center}.ctl .full{margin-left:auto}@media(max-width:480px){.ctl .full{margin:0;flex:1 0 100%}}
+.deck:fullscreen{border-radius:0;margin:0}.deck:fullscreen .track{height:100%}.deck:fullscreen .track>*{height:100%;aspect-ratio:auto}
+.qrs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:32px;text-align:center}@media(max-width:800px){.qrs{grid-template-columns:repeat(2,minmax(0,1fr))}}.qrs img{width:100%;height:auto;border-radius:14px}.qrs a{display:block;font:700 18px Geologica,Arial;padding:12px 0}
+</style></head><body>
+<header><div class="in"><a class="brand" href="#bas"><span id="lg"></span>Жанында</a><nav aria-label="Бөлімдер"><a href="#komek">Көмек сұрау</a><a href="#erikti">Ерікті болу</a><a href="#joba">Жоба туралы</a><a href="#slaid">Презентация</a><a href="#beine">Бейнеролик</a><a href="#derek">Деректер</a><a href="#prompt">Промпттар</a><a href="#etika">Этика</a><a href="#qr">QR</a></nav></div></header>
+<main>
+<section class="hero" id="bas"><div class="txt"><h1>Көмек бір хабарлама жерде</h1><p>Не керек екенін өз сөзіңізбен жазыңыз. «Жанында» өтінішті түсініп, маңайдағы лайықты еріктіні ұсынады.</p><div class="row"><a class="btn" href="#komek">Көмек сұрау</a><a class="btn alt" href="#erikti">Ерікті болу</a></div></div><div class="art" id="art"></div></section>
+
+<section class="band" id="komek"><div class="in"><h2>Сізге қандай көмек керек?</h2><p class="lead">Қазақша не орысша жазыңыз. Мәтін осы құрылғыдан шықпайды.</p>
+<div class="tool"><form id="rf"><div class="f"><label for="req">Өтініш</label><textarea id="req">Лифт істемей тұр, дәрім таусылып қалды. Дәріханадан қысым дәрісін әкеліп беріңізші</textarea></div>
+<div class="f"><span class="lab">Немесе мысалды таңдаңыз</span><div class="chips" id="ex"></div></div>
+<div class="f"><label for="dist">Алматының қай ауданында тұрасыз?</label><select id="dist"></select></div><button class="btn">Ерікті табу</button></form>
+<div class="out" id="out" aria-live="polite"></div></div></div></section>
+
+<section class="band deep" id="erikti"><div class="in two"><div><h2>Аптасына бір сағат та жетеді</h2><p class="lead">Не істей алатыныңызды белгілеңіз. Жүйе сізге тек дағдыңызға, ауданыңызға және уақытыңызға сай өтініштерді көрсетеді.</p><div id="vart" style="margin-top:28px"></div></div>
+<form id="vf"><div class="f"><label for="vname">Атыңыз</label><input type="text" id="vname" maxlength="24" autocomplete="off" required></div><div class="f"><label for="vdist">Ауданыңыз</label><select id="vdist"></select></div>
+<div class="f"><span class="lab">Қандай көмек бере аласыз?</span><div class="chips" id="vsk"></div></div><div class="f"><span class="lab">Қай уақытта боссыз?</span><div class="chips" id="vtm"></div></div>
+<button class="btn">Ерікті болып тіркелу</button><p id="vmsg" role="status" style="margin-top:14px;font-weight:600"></p><p class="small" style="margin-top:8px">Прототипте тіркелу тек осы браузерде сақталады.</p></form></div></section>
+
+<section class="band" id="qalai"><div class="in"><h2>Өтініштен кездесуге дейін</h2><ol class="steps" id="steps"></ol></div></section>
+
+<section class="band" id="joba" style="padding-top:0"><div class="in"><h2>Жоба туралы</h2><p class="lead">Көмектескісі келетін адам мен мұқтаж адам бір-бірін таба алмайды. «Жанында» екеуін бір хабарламамен табыстырады.</p><div class="goals" id="goals"></div>
+<div class="brandrow"><div class="em" id="em"></div><div><h3>Эмблема және бренд</h3><p>Бір-біріне еңкейген екі адам Volunteer сөзінің V әрпін құрайды. Маржан түс еріктіні, жасыл түс көмек алушыны білдіреді. Слоганы: «Көмек бір хабарлама жерде».</p><div class="sw"><span style="background:#0f5b5a;color:#fff6df">Жасыл #0F5B5A</span><span style="background:#ffcf4d;color:#0b3b3c">Сары #FFCF4D</span><span style="background:#f4603f;color:#0b3b3c">Маржан #F4603F</span></div></div></div></div></section>
+
+<section class="band deep" id="slaid"><div class="in"><h2>Презентация</h2><div class="deck" id="deck"><div class="track" id="track" tabindex="0" aria-label="Презентация слайдтары"></div></div><div class="ctl"><button type="button" id="prev">Алдыңғы</button><span id="num" role="status">1 / 11</span><button type="button" id="next">Келесі</button><button type="button" class="full" id="full">Толық экран</button></div></div></section>
+
+<section class="band sun" id="beine"><div class="in"><h2>Айгүл апа мен Арманның хикаясы</h2><video id="film" controls playsinline preload="metadata" poster="poster.jpg" src="film.mp4"></video><p class="small" style="margin-top:12px">Кейіпкерлер ойдан шығарылған. Дауыс: Microsoft Edge TTS, «Дәулет».</p></div></section>
+
+<section class="band" id="derek"><div class="in"><h2>Еріктілер 2020 жылдан бері он есе көбейді</h2><p class="lead">Көмектескісі келетін адам көп. Енді оларды нақты мұқтаж адаммен жылдам байланыстыру керек.</p><div class="two" style="margin-top:34px" id="charts"></div><div class="figs" id="figs"></div>
+<details style="margin-top:32px"><summary>Дереккөздер мен ескертулер</summary><ol class="src" id="src"></ol><p class="small">2020 жылғы еріктілер саны есептелген: 505 мың ÷ 10. «Белсенді ерікті» ұғымы министрліктің санау әдісіне сүйенеді, басқа зерттеулерде сан өзгеше болуы мүмкін.</p></details></div></section>
+
+<section class="band" id="prompt" style="padding-top:0"><div class="in two"><div><h2>Жоба қалай жасалды</h2><p class="lead">Негізгі тапсырмалардың құрылымдалған нұсқасы. Көшіріп алып, нәтижені өзіңіз қайталап көре аласыз.</p><div id="tools" style="margin-top:26px"></div></div><div id="pr"></div></div></section>
+
+<section class="band deep" id="etika"><div class="in"><h2>Соңғы шешімді адам қабылдайды</h2><p class="lead">ЖИ тек ұсынады. Қате жіберуі мүмкін екенін ескеріп, мына ережелерді енгіздік.</p><div class="eth" id="eth"></div></div></section>
+<section class="band" id="qr"><div class="in"><h2>Телефоннан ашу</h2><div class="qrs" id="qrs"></div></div></section>
+</main>
+<footer><div class="in"><a class="brand" href="#bas"><span id="lg2"></span>Жанында</a><p>AI Volunteer жобасы, «Жасанды интеллект негіздері» пәні. Оқу прототипі: еріктілер тізімі ойдан құрастырылған.</p><p>Шұғыл жағдайда: <a href="tel:112">112</a></p></div></footer>
+<script src="art.js"></script><script src="ml.js"></script>
+<script>{
+const $=i=>document.getElementById(i),A=ART,esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const DARK='#fff6df';
+$('lg').innerHTML=A.svg(A.logo('#f4603f','currentColor','currentColor'),'0 0 100 100','aria-hidden="true"');
+$('lg2').innerHTML=A.svg(A.logo('#f4603f','#a9d3c8',DARK),'0 0 100 100','aria-hidden="true" width="34"');
+$('art').innerHTML=A.svg(A.hero().replace('var(--sun,','var(--sunc,'),innerWidth>820?'0 150 1920 930':'0 90 1920 990','role="img" aria-label="Алматы ауласында еріктілер қарт апаға және арбадағы ер адамға көмектесіп тұр"');
+$('vart').innerHTML=A.svg(A.tea({floor:'#0b3b3c'}),'150 90 1700 930','role="img" aria-label="Апа мен студент шай ішіп отыр" style="border-radius:18px"');
+const DIST=['Алатау','Алмалы','Әуезов','Бостандық','Жетісу','Медеу','Наурызбай','Түрксіб'];
+const NEAR={'Алатау':'Әуезов Жетісу Наурызбай','Алмалы':'Бостандық Әуезов Жетісу Медеу','Әуезов':'Алатау Алмалы Бостандық Наурызбай','Бостандық':'Алмалы Әуезов Медеу Наурызбай','Жетісу':'Алатау Алмалы Түрксіб Медеу','Медеу':'Бостандық Алмалы Түрксіб Жетісу','Наурызбай':'Алатау Әуезов Бостандық','Түрксіб':'Жетісу Медеу'};
+const TIME={today:'Бүгін',tomorrow:'Ертең',weekend:'Демалыс күндері'};
+const V=[['Арман','Бостандық','delivery escort digital','today tomorrow','boy','#f4603f'],['Дана','Бостандық','study talk','today weekend','girl','#0f5b5a'],['Ерлан','Алмалы','home delivery','today tomorrow weekend','man','#2f8480'],['Аружан','Медеу','escort talk delivery','today tomorrow','girl','#c9432a'],['Тимур','Әуезов','digital study','tomorrow weekend','boy','#0f5b5a'],['Сәуле','Алатау','talk escort','today weekend','girl','#f4603f'],['Нұрлан','Жетісу','home escort','tomorrow weekend','man','#f4603f'],['Мадина','Түрксіб','study digital delivery','today weekend','girl','#2f8480'],['Бекзат','Наурызбай','delivery home','today tomorrow','boy','#2f8480'],['Алина','Алмалы','talk study escort','tomorrow weekend','girl','#c9432a'],['Самат','Медеу','home digital','today weekend','man','#0f5b5a'],['Жанель','Әуезов','delivery escort talk','today tomorrow weekend','girl','#0f5b5a']]
+.map(v=>({n:v[0],d:v[1],sk:v[2].split(' '),tm:v[3].split(' '),look:v[4],top:v[5]}));
+const KEY='zhanynda-eriktiler';let mine=[];try{mine=JSON.parse(localStorage.getItem(KEY))||[]}catch(e){}
+const opt=DIST.map(d=>`<option>${d}</option>`).join('');$('dist').innerHTML=$('vdist').innerHTML=opt;$('dist').value=$('vdist').value='Бостандық';
+const EX=['Ертең емханаға арбамен бару керек','Балама математикадан сабақ түсіндіріп беріңізші','Әжем eGov қолдануды үйренгісі келеді','Үйде жалғызбын, әңгімелесетін адам керек','Жүрегім қатты ауырып тұр'];
+$('ex').innerHTML=EX.map(e=>`<button type="button">${e}</button>`).join('');
+$('ex').onclick=e=>{const b=e.target.closest('button');if(b){$('req').value=b.textContent;find()}};
+$('rf').onsubmit=e=>{e.preventDefault();find();if(innerWidth<820)$('out').scrollIntoView({block:'start'})};$('dist').onchange=()=>find();
+function rank(cat,u,d){const need=u===3?'today':u===2?'tomorrow':null;return [...mine,...V].filter(v=>v.sk.includes(cat)).map(v=>{const g=v.d===d?30:NEAR[d].includes(v.d)?18:6,t=!need||v.tm.includes(need)?20:4;return{...v,sc:50+g+t,why:[v.d+(g===30?' ауданы, сізбен көрші':g===18?' ауданы, іргелес':' ауданы, алысырақ'),!need?'Бос уақыты: '+v.tm.map(x=>TIME[x].toLowerCase()).join(', '):t===20?TIME[need]+' бос':TIME[need]+' бос емес']}}).sort((a,b)=>b.sc-a.sc).slice(0,3)}
+const face=v=>A.svg(A.person({x:50,y:228,look:v.look||'boy',top:v.top||'#2f8480'}),'0 -10 100 100','aria-hidden="true"');
+function find(force){const s=$('req').value.trim(),o=$('out');
+ if(ML.danger(s)&&!force){o.innerHTML=`<div class="alarm"><b>Қазір 112 нөміріне қоңырау шалыңыз</b><p>Бұл шұғыл жағдайға ұқсайды. Ерікті жедел жәрдемнің орнына жүрмейді. Жедел жәрдем: 103, өрт сөндіру: 101, полиция: 102.</p></div><p class="small" style="margin-top:14px">Шұғыл емес болса, өтінішті басқаша сипаттап жазыңыз.</p>`;return}
+ const r=ML.predict(s);if(!force&&(r.known<12||!r.words.length||r.probs[0].p<.45)){o.innerHTML='<div class="got"><b>Толығырақ жазыңызшы</b></div><p>Модель өтінішті сенімді түсінбеді. Не істеу керегін бір сөйлеммен сипаттаңыз немесе көмек түрін өзіңіз таңдаңыз.</p>'+cats(null);return}
+ const c=typeof force==='string'?force:r.top,u=ML.urgency(s),L=rank(c,u.k,$('dist').value);
+ o.innerHTML=`<div class="got"><b>${ML.CATS[c]}</b><span class="tag k${u.k}">${u.t}</span></div><p class="small">${force?'Көмек түрін өзіңіз таңдадыңыз.':'Мына сөздерден түсінді: '+r.words.map(esc).join(', ')+'.'}</p>`+
+ L.map((v,i)=>`<div class="v"><div class="av">${face(v)}</div><div><h3>${esc(v.n)}</h3><ul>${v.why.map(w=>`<li>${esc(w)}</li>`).join('')}</ul></div><span class="pct" title="Дағды 50, аудан 30, уақыт 20 ұпай">${v.sc}%</span><button type="button" data-i="${i}">${esc(v.n)} еріктіге жіберу</button></div>`).join('')+
+ `<p class="small" style="margin-top:14px">Сәйкестік: дағды 50, аудан 30, уақыт 20 ұпай. Еріктілер мысал ретінде берілген.</p>`+cats(c);
+ o.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>{const v=L[b.dataset.i];o.innerHTML=`<div class="got"><b>Өтініш дайын</b></div><p>${esc(v.n)} қабылдаса, сізге хабарлама келеді. Кездесу алдында еріктінің куәлігін тексеріңіз, ақша мен банк картасын бермеңіз.</p><p class="small" style="margin:12px 0 18px">Бұл прототип: нақты адамға хабарлама жіберілген жоқ.</p><button type="button" class="btn" id="again">Тізімге оралу</button>`;$('again').onclick=()=>find(force)})}
+const cats=c=>`<details style="margin-top:14px" ${c?'':'open'}><summary>${c?'Дұрыс түсінбеді ме? Түрін өзгерту':'Көмек түрі'}</summary><div class="chips" id="cc">${Object.entries(ML.CATS).map(([k,t])=>`<button type="button" data-c="${k}" aria-pressed="${k===c}">${t}</button>`).join('')}</div></details>`;
+$('out').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b)find(b.dataset.c)});
+const tog=(id,o)=>{$(id).innerHTML=Object.entries(o).map(([k,t])=>`<button type="button" data-k="${k}" aria-pressed="false">${t}</button>`).join('');$(id).onclick=e=>{const b=e.target.closest('button');if(b)b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')}};
+const val=id=>[...$(id).querySelectorAll('[aria-pressed=true]')].map(b=>b.dataset.k);tog('vsk',ML.CATS);tog('vtm',TIME);
+$('vf').onsubmit=e=>{e.preventDefault();const sk=val('vsk'),tm=val('vtm'),n=$('vname').value.trim();if(!n||!sk.length||!tm.length){$('vmsg').textContent='Атыңызды жазып, кемінде бір көмек түрі мен бір уақытты таңдаңыз.';return}
+ mine.unshift({n,d:$('vdist').value,sk,tm});try{localStorage.setItem(KEY,JSON.stringify(mine.slice(0,20)))}catch(x){}
+ $('vmsg').textContent=`Рақмет, ${n}! Енді «Көмек сұрау» бөліміндегі сәйкес өтініштерде сіз де шығасыз.`;$('vname').value='';document.querySelectorAll('#vsk button,#vtm button').forEach(b=>b.setAttribute('aria-pressed','false'));find()};
+$('steps').innerHTML=[['Өз сөзімен жазады','Апа ұзақ форма толтырмайды, бір сөйлем жеткілікті.',A.alone(),'880 180 860 645'],['Модель түсінеді','Өтініштің түрі мен жеделдігін анықтап, қай сөзге сүйенгенін көрсетеді.',A.courtyard(),'820 180 1000 750'],['Ерікті қабылдайды','Лайықты үш адам ұсынылады. Таңдауды адамдар жасайды.',A.bench({smile:1}),'960 300 860 645'],['Кездеседі','Көмек аяқталған соң екі жақ бір-біріне пікір қалдырады.',A.tea(),'880 180 960 720']].map((s,i)=>`<li>${A.svg(s[2]+(i===1?`<g transform="translate(1130 330)"><rect width="420" height="300" rx="36" fill="#0b3b3c"/><g fill="#fff6df"><rect x="40" y="44" width="250" height="26" rx="13"/><rect x="40" y="88" width="330" height="26" rx="13" fill="#f4603f"/><rect x="40" y="132" width="190" height="26" rx="13"/></g><g fill="#ffcf4d"><rect x="40" y="196" width="320" height="18" rx="9"/><rect x="40" y="226" width="120" height="18" rx="9" opacity=".6"/><rect x="40" y="256" width="60" height="18" rx="9" opacity=".4"/></g></g>`:''),s[3],'aria-hidden="true"')}<h3>${s[0]}</h3><p>${s[1]}</p></li>`).join('');
+const ch=(t,u,d)=>{const m=Math.max(...d.map(x=>x[1]));return`<figure class="chart"><h3>${t}</h3>${d.map((x,i)=>`<div class="b ${i===2?'last':''}"><span>${x[0]}</span><div class="t" title="${x[0]}: ${x[2]} ${u}"><i style="width:${x[1]/m*62}%"></i><b>${x[2]}</b></div></div>`).join('')}</figure>`};
+$('charts').innerHTML=ch('Белсенді еріктілер, адам','адам',[[2020,50.5,'≈ 50 мың'],[2025,300,'≈ 300 мың'],[2026,505,'505 мың']])+ch('Волонтерлік ұйымдар','ұйым',[[2020,224,'224'],[2025,810,'810'],[2026,906,'906']]);
+$('figs').innerHTML=[['≈ 2,5 млн','адамға еріктілер 2026 жылы көмек көрсетті'],['762,4 мың','мүгедектігі бар адам бар (2026 жылғы 1 қазан)'],['124,6 мың','солардың 18 жасқа толмағаны']].map(f=>`<div><b>${f[0]}</b><span>${f[1]}</span></div>`).join('');
+$('src').innerHTML=[['Мәдениет және ақпарат министрлігінің дерегі: 2026 жылғы еріктілер, ұйымдар, көмек алғандар (CentralAsia.media)','https://centralasia.media/art:83642/'],['Министрлік дерегі: 505 мың ерікті, 224-тен 906 ұйымға дейін («Жайық Пресс»)','https://zhaikpress.kz/ru/news/v-2026-godu-volontery-kazaxstana-okazali-pomoshh-bolee-chem-25-mln-chelovek/'],['Министрлік дерегі: 300 мыңнан астам ерікті, 810 ұйым, 2020 жылмен салыстырғанда алты есе (24.kz)','https://24.kz/kz/zha-aly-tar/kogam/801000-kazakstanda-volonterler-sany-6-ese-artyp-300-mynnan-asty'],['Мүгедектігі бар адамдар, 2026 жылғы 9 айдың қорытындысы (gov.kz)','https://www.gov.kz/org/lspm/documents/details/1097044?lang=ru']].map(s=>`<li><a href="${s[1]}">${s[0]}</a></li>`).join('');
+const T=ML.test();
+$('tools').innerHTML=[['Claude','Идея, мәтін, сайт коды, иллюстрация, презентация, дерек іздеу'],['Өз моделіміз (Naive Bayes)',`Өтініш түрін анықтайды. ${ML.trainN} сөйлеммен үйретілді, бөлек ${T.n} сөйлемнің ${T.ok}-ін дұрыс таныды. Тест шағын әрі оны өзіміз құрастырдық, нақты өмірде дәлдік төмен болуы мүмкін.`],['Microsoft Edge TTS','Роликтегі қазақша дауысты мәтіннен синтездеді.'],['Whisper','Дауысты қайта мәтінге айналдырып, анықтығын тексерді. Бірнеше дауыстың түсініктірегі таңдалды.']].map(t=>`<h3 style="margin-top:18px">${t[0]}</h3><p>${t[1]}</p>`).join('');
+const P=[['Идея мен бренд','Сен әлеуметтік жобалар бойынша сарапшысың. Қазақстандағы еріктілер мен көмекке мұқтаж адамдарды (жалғызбасты қарттар, мүгедектігі бар адамдар, көпбалалы отбасылар) байланыстыратын платформа ойлап тап. Мәселені, мақсатты аудиторияны, күтілетін нәтижені, қысқа қазақша атауды, слоганды және эмблема идеясын ұсын. Атау апаға да, студентке де түсінікті болсын.'],['Веб-сайт','Осы жобаға қазақ тілінде бір беттік сайт жаса: көмек сұрау, ерікті болып тіркелу, қалай жұмыс істейді, деректер, бейнеролик, промпттар, этика. Телефонда да, компьютерде де оқылсын. Түстері: сары, қою жасыл, маржан. Көмек сұрау бөлімі шынымен жұмыс істесін: мәтінді талдап, үш еріктіні себебімен ұсынсын.'],['Мәтінді түсінетін модель','Браузерде жұмыс істейтін мәтін жіктегішін жаз. Алты санат: жеткізу, серік болу, оқу, үй шаруасы, цифрлық көмек, сөйлесу. Қазақша және орысша мысал сөйлемдермен үйрет. Бөлек тест жиынында дәлдігін өлшеп, қателерін көрсет. Шұғыл жағдайды танып, 112-ге бағытта.'],['Бейнеролик','75 секундтық анимациялық ролик сценарийін жаз: бесінші қабаттағы жалғыз апа, бос отырған студент, екеуін табыстыратын платформа. Әр көріністің ұзақтығын, экрандағы мәтінін және қимылын көрсет. Соңында слоган шықсын. Кейіпкерлер сайттағыдай болсын.'],['Деректерді тексеру','Қазақстандағы еріктілер саны туралы 2020–2026 жылдардағы деректі тап. Әр санға дереккөз бен күнін көрсет. Дереккөздер қайшы келсе, айырмашылығын және себебін жаз. Расталмаған санды қолданба.']];
+$('pr').innerHTML=P.map((p,i)=>`<details ${i?'':'open'}><summary>${p[0]}</summary><pre>${p[1]}</pre><button type="button" class="copy" data-p="${i}">Көшіру</button></details>`).join('');
+$('pr').onclick=async e=>{const b=e.target.closest('[data-p]');if(!b)return;try{await navigator.clipboard.writeText(P[b.dataset.p][1]);b.textContent='Көшірілді'}catch(x){b.textContent='Мәтінді белгілеп көшіріңіз'}setTimeout(()=>b.textContent='Көшіру',1800)};
+$('eth').innerHTML=[['Шұғыл жағдайды өткізіп жібермеу','«Жүрегім ауырып тұр» деген сияқты хабарламада ерікті ұсынылмайды, бірден 112 нөмірі көрсетіледі.'],['Түсіндірмесі бар ұсыныс','Модель қай сөзге сүйенгенін және ұпайдың қалай құралғанын көрсетеді. Қате болса, адам түрін өзі өзгертеді.'],['Жеке деректі қорғау','Өтініш мәтіні құрылғыда өңделеді. Мекенжай, ЖСН не диагноз сұралмайды.'],['Қауіпсіз кездесу','Нақты іске қосылғанда еріктінің жеке басы тексеріліп, екі жақ та пікір қалдыруы керек.'],['Дерекпен салыстыру','Әр сан дереккөзімен берілді. Есептелген мән мен әдіс айырмашылығы бөлек жазылды.'],['Авторлық құқық','Суреттер осы жобаға арнап салынды, қаріптер ашық лицензиялы. ЖИ қолданылған жерлер ашық көрсетілді.']].map(e=>`<div><h3>${e[0]}</h3><p style="margin-top:6px">${e[1]}</p></div>`).join('');
+$('em').innerHTML=A.svg(A.logo(),'4 0 92 98','role="img" aria-label="Жанында эмблемасы"');
+$('goals').innerHTML=[['Мәселе','Қарт адамға ұзақ форма толтыру қиын. Ерікті маңайында кімге көмек керегін білмейді.'],['Мақсатты аудитория','Жалғызбасты қарттар, мүгедектігі бар адамдар, көпбалалы отбасылар және студент еріктілер.'],['Мақсат','Бір сөйлем өтініш бойынша дағдысы, ауданы, уақыты сай еріктіні бірден ұсыну.'],['Күтілетін нәтиже','Жұмыс істейтін сайт-прототип және қазақша өтінішті танитын модель.']].map(g=>`<div><h3>${g[0]}</h3><p>${g[1]}</p></div>`).join('');
+const SL=['Титул беті','Мәселе мен мақсат','Ұсынылған шешім','ЖИ құралдары мен промпттар','Эмблема және дизайн','Сайт','Бейнеролик','Инфографика','Сыни бағалау және ЖИ этикасы','QR-кодтар','Қорытынды және дереккөздер'],tr=$('track');
+tr.innerHTML=SL.map((t,i)=>i===6?'<video id="film2" controls playsinline preload="none" poster="poster.jpg" src="film.mp4" aria-label="Бейнеролик"></video>':`<img src="slides/${i+1}.jpg" alt="${i+1}-слайд: ${t}" width="1920" height="1080">`).join('');
+let cur=0,want=0;const quiet=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const show=()=>{$('num').textContent=`${cur+1} / ${SL.length}`;$('prev').disabled=!cur;$('next').disabled=cur===SL.length-1;if(cur!==6)$('film2').pause()};
+const go=i=>{want=cur=Math.max(0,Math.min(SL.length-1,i));show();tr.scrollTo({left:cur*tr.clientWidth,behavior:quiet?'auto':'smooth'})};
+let idle;tr.addEventListener('scroll',()=>{clearTimeout(idle);idle=setTimeout(()=>{want=cur=Math.round(tr.scrollLeft/tr.clientWidth);show()},140)},{passive:true});
+const sizeRO=new ResizeObserver(()=>{clearTimeout(idle);cur=want;tr.scrollTo({left:want*tr.clientWidth,behavior:'instant'})});sizeRO.observe(tr);
+$('prev').onclick=()=>go(cur-1);$('next').onclick=()=>go(cur+1);
+const FS=()=>document.fullscreenElement===$('deck');
+addEventListener('keydown',e=>{if(!FS()&&document.activeElement!==tr)return;const d={ArrowRight:1,PageDown:1,ArrowLeft:-1,PageUp:-1}[e.key];if(d){e.preventDefault();go(cur+d)}},true);
+$('full').onclick=async()=>{try{await $('deck').requestFullscreen();tr.focus()}catch(x){$('full').textContent='Бұл құрылғыда қолжетімсіз'}};
+$('deck').addEventListener('click',e=>{if(FS()&&e.target.tagName==='IMG')go(cur+(e.clientX<innerWidth/3?-1:1))});show();
+$('qrs').innerHTML=[['site','Веб-сайт','#bas'],['video','Бейнеролик','#beine'],['prompt','Промпттар','#prompt'],['deck','Презентация','#slaid']].map(q=>`<div><img src="qr_${q[0]}.png" alt="${q[1]} QR-коды" width="360" height="360"><a href="${q[2]}">${q[1]}</a></div>`).join('');
+find();
+}</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>
